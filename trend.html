@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mastitis Trend</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      background: #0e2236;
+      color: white;
+      font-family: Arial, sans-serif;
+      overflow: hidden; /* 🔥 prevent page scrolling */
+    }
+
+    .header {
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header h2 {
+      color: #4dd0a8;
+      margin: 0;
+    }
+
+    .controls {
+      padding: 0 24px 12px;
+    }
+
+    select {
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+
+    /* 🔥 MAIN FIX */
+    .chart-wrapper {
+      width: 100%;
+      height: calc(100vh - 140px); /* fits screen without scroll */
+      padding: 0 16px 16px;
+      box-sizing: border-box;
+    }
+
+    canvas {
+      width: 100% !important;
+      height: 100% !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h2>Mastitis</h2>
+    <div id="dateRange"></div>
+  </div>
+
+  <div class="controls">
+    RFID:
+    <select id="rfidSelect"></select>
+  </div>
+
+  <!-- 🔥 WRAPPER ADDED -->
+  <div class="chart-wrapper">
+    <canvas id="trendChart"></canvas>
+  </div>
+
+  <script src="trend.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+File Name: 18122025.txt
+Hardware No.: 10785640
+Test Count: 1
+RFID No.:  73 2B 80 17
+Time: 10:58:01
+Battery%: 81
+EC: 7.96, 7.92, 7.94, 7.95
+Temperature: 26.13, 25.87, 26.13, 26.30
+Clinical: FL  
+Sub Clinical: BL     
+File Name: 18122025.txt
+Hardware No.: 10785640
+Test Count: 1
+RFID No.:  72 47 2E 51
+Time: 11:01:27
+Battery%: 81
+EC: 4.16, 7.96, 4.15, 7.98
+Temperature: 25.96, 25.61, 26.04, 26.04
+Clinical:    
+Sub Clinical: FR     
+File Name: 18122025.txt
+Hardware No.: 10785640
+Test Count: 1
+RFID No.:  73 2B 80 17
+Time: 11:04:36
+Battery%: 80
+EC: 4.05, 4.15, 4.16, 4.99
+Temperature: 25.96, 25.70, 25.70, 25.87
+Clinical:     
+Sub Clinical:    

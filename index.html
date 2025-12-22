@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SPIFFS File Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>SPIFFS File Manager</h1>
+
+<!-- ===== TOP BUTTONS ===== -->
+<div class="top-buttons">
+  <button class="btn blue" onclick="openTrend()">📊 7-Day Trend</button>
+</div>
+<script>
+function openTrend() {
+  window.open("trend.html", "_blank");
+}
+</script>
+
+<!-- ===== FILE TABLE ===== -->
+<table>
+  <thead>
+    <tr>
+      <th>Filename</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="fileTableBody"></tbody>
+</table>
+
+<!-- ===================================================== -->
+<!-- ===== EXISTING TEST VISUALIZATION MODAL (UNCHANGED) === -->
+<!-- ===================================================== -->
+<div id="visualModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">✖</span>
+
+    <h3>Test Visualization</h3>
+
+    <label><b>Select Test:</b></label>
+    <select id="testSelect" onchange="reVisualize()"></select>
+
+    <div class="device-header">
+      <span id="dateLabel"></span>
+      <span id="timeLabel"></span>
+      <span id="rfidLabel"></span>
+    </div>
+
+    <!-- ===== CIRCULAR VISUALIZATION ===== -->
+    <div class="circle">
+      <div id="FL" class="quad fl">FL</div>
+      <div id="FR" class="quad fr">FR</div>
+      <div id="BL" class="quad bl">BL</div>
+      <div id="BR" class="quad br">BR</div>
+
+      <!-- Divider lines -->
+      <div class="divider vertical"></div>
+      <div class="divider horizontal"></div>
+    </div>
+
+    <div class="legend">
+      <span class="normal">● Normal</span>
+      <span class="sub">● Sub-Clinical</span>
+      <span class="clinical">● Clinical</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================== -->
+<!-- ===== NEW 7-DAY TREND MODAL ========== -->
+<!-- ===================================== -->
+<div id="trendModal" class="modal">
+  <div class="modal-content large">
+    <span class="close" onclick="closeTrend()">✖</span>
+
+    <h3>7-Day Trend Analysis</h3>
+
+    <label><b>Select RFID:</b></label>
+    <select id="rfidSelect" onchange="renderTrend()"></select>
+
+    <canvas id="trendChart"></canvas>
+  </div>
+</div>
+
+<!-- ===== CHART.JS (FOR GRAPH) ===== -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- ===== MAIN SCRIPT ===== -->
+<script src="script.js"></script>
+
+</body>
+</html>
